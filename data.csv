@@ -1,0 +1,43 @@
+model,student,score
+Machine learning is a subset of AI,Machine learning is a subset of AI,10
+Machine learning is a subset of AI,ML is part of artificial intelligence,9
+Machine learning is a subset of AI,Machine learning learns from data,8
+Machine learning is a subset of AI,ML uses data to learn,7
+Machine learning is a subset of AI,Machine learning is programming,4
+Machine learning is a subset of AI,Machine learning stores data,2
+
+Artificial intelligence simulates human intelligence,AI simulates human intelligence,10
+Artificial intelligence simulates human intelligence,AI makes machines think like humans,9
+Artificial intelligence simulates human intelligence,AI allows machines to learn,8
+Artificial intelligence simulates human intelligence,AI is used in robots,6
+Artificial intelligence simulates human intelligence,AI is only robots,3
+
+Cloud computing delivers services over the internet,Cloud computing provides services via internet,10
+Cloud computing delivers services over the internet,Cloud services are online computing resources,9
+Cloud computing delivers services over the internet,Cloud provides storage and computing,8
+Cloud computing delivers services over the internet,Cloud is internet storage,6
+Cloud computing delivers services over the internet,Cloud is hardware,3
+
+A database is an organized collection of data,A database stores organized data,10
+A database is an organized collection of data,Database manages data efficiently,9
+A database is an organized collection of data,Database stores data,8
+A database is an organized collection of data,Database is software,6
+A database is an organized collection of data,Database is hardware,2
+
+Operating system manages hardware and software,OS manages hardware and software,10
+Operating system manages hardware and software,OS controls system resources,9
+Operating system manages hardware and software,OS runs programs,8
+Operating system manages hardware and software,OS is application software,5
+Operating system manages hardware and software,OS is only hardware,2
+
+Computer network connects devices,A computer network connects devices,10
+Computer network connects devices,Network allows communication between systems,9
+Computer network connects devices,Network shares resources,8
+Computer network connects devices,Network is internet only,6
+Computer network connects devices,Network is a single computer,2
+
+Normalization reduces redundancy in database,Normalization reduces data redundancy,10
+Normalization reduces redundancy in database,Normalization improves data integrity,9
+Normalization reduces redundancy in database,Normalization organizes data,8
+Normalization reduces redundancy in database,Normalization is indexing,5
+Normalization reduces redundancy in database,Normalization deletes data,2

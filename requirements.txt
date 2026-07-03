@@ -1,0 +1,8 @@
+
+streamlit
+pytesseract
+pillow
+transformers
+datasets
+torch
+pandas
